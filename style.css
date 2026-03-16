@@ -1,0 +1,77 @@
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.6;color:#e0e0e0;background:linear-gradient(135deg,#0d1117,#161b22);min-height:100vh}
+
+.container{max-width:800px;margin:0 auto;padding:4rem 1.5rem}
+
+header{text-align:center;margin-bottom:5rem;padding:3rem 0;border-bottom:1px solid #30363d}
+
+.avatar{width:100px;height:100px;background:linear-gradient(135deg,#58a6ff,#238636);border-radius:50%;margin:0 auto 1.5rem;display:flex;align-items:center;justify-content:center;font-size:2.5rem;font-weight:700;color:#fff}
+
+header h1{font-size:2.8rem;font-weight:700;color:#fff;margin-bottom:0.5rem;letter-spacing:-0.02em}
+header .role{color:#58a6ff;font-size:1.2rem;font-weight:500;margin-bottom:1rem}
+header .tagline{color:#8b949e;font-size:1.1rem;max-width:500px;margin:0 auto}
+
+.social-links{margin-top:1.5rem;display:flex;justify-content:center;gap:1rem;flex-wrap:wrap}
+.social-links a{color:#8b949e;text-decoration:none;padding:0.5rem 1rem;border:1px solid #30363d;border-radius:6px;transition:all .2s}
+.social-links a:hover{color:#58a6ff;border-color:#58a6ff}
+
+section{margin-bottom:4rem}
+
+h2{font-size:0.875rem;font-weight:600;color:#8b949e;text-transform:uppercase;letter-spacing:0.15em;margin-bottom:1.5rem;display:flex;align-items:center;gap:0.75rem}
+h2::before{content:'';width:30px;height:2px;background:#58a6ff}
+
+.about p{color:#c9d1d9;font-size:1.05rem;line-height:1.9;margin-bottom:1.25rem}
+.about p:last-child{margin-bottom:0}
+
+.job,.project,.edu-item{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:1.75rem;margin-bottom:1.5rem}
+.project{background:linear-gradient(145deg,#161b22,#1c2128)}
+
+.job-header{margin-bottom:1rem;padding-bottom:1rem;border-bottom:1px solid #21262d}
+.job-header h3{color:#fff;font-size:1.2rem;font-weight:600;margin-bottom:0.5rem}
+.job-header .company{color:#58a6ff;font-size:1rem;font-weight:500}
+.job-header .period,.edu-item .year{color:#6e7681;font-size:0.9rem;float:right}
+
+.job ul,.project-highlights{list-style:none;padding-left:0}
+.job li,.project-highlights li{color:#8b949e;font-size:0.95rem;padding:0.4rem 0 0.4rem 1.5rem;position:relative}
+.job li::before{content:'→';position:absolute;left:0;color:#238636}
+
+.skill-category{margin-bottom:1.75rem}
+.skill-category:last-child{margin-bottom:0}
+.skill-category h3{color:#c9d1d9;font-size:0.95rem;font-weight:500;margin-bottom:0.75rem}
+
+.skills-list{display:flex;flex-wrap:wrap;gap:0.6rem;list-style:none}
+.skills-list li{background:#21262d;color:#c9d1d9;padding:0.5rem 1rem;border-radius:8px;font-size:0.9rem;border:1px solid #30363d}
+
+.projects{display:grid;gap:1.5rem}
+
+.project h3{color:#fff;font-size:1.25rem;font-weight:600;margin-bottom:0.75rem}
+.project>p{color:#8b949e;font-size:0.95rem;margin-bottom:1rem;line-height:1.7}
+
+.project-highlights{margin-bottom:1rem}
+.project-highlights li{font-size:0.9rem;padding-left:1.2rem}
+.project-highlights li::before{content:'•';color:#58a6ff}
+
+.project .tech{color:#58a6ff;font-size:0.85rem;font-weight:500;display:block;margin-bottom:1rem}
+
+.project-links{display:flex;gap:1rem}
+.project-links a{color:#8b949e;text-decoration:none;font-size:0.9rem;padding:0.4rem 0.8rem;border:1px solid #30363d;border-radius:6px;transition:all .2s}
+.project-links a:hover{color:#58a6ff;border-color:#58a6ff}
+
+.edu-item h3{color:#fff;font-size:1.1rem;font-weight:600;margin-bottom:0.5rem}
+.edu-item .institution{color:#58a6ff;font-size:0.95rem}
+.edu-item p{color:#8b949e;font-size:0.9rem;margin-top:0.75rem}
+
+.contact{text-align:center}
+.contact-intro{color:#8b949e;font-size:1rem;max-width:500px;margin:0 auto 1.5rem;line-height:1.7}
+
+.contact-box{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:2rem;display:inline-block}
+.contact-box a{color:#58a6ff;text-decoration:none;display:block;margin-bottom:0.75rem;font-size:1.1rem;transition:color .2s}
+.contact-box a:hover{color:#fff}
+.contact-box a:last-child{margin-bottom:0}
+
+footer{text-align:center;margin-top:5rem;padding-top:2rem;border-top:1px solid #21262d;color:#6e7681;font-size:0.875rem}
+
+@media(max-width:600px){.container{padding:2rem 1rem}header h1{font-size:2.2rem}.avatar{width:80px;height:80px;font-size:2rem}.job-header .period,.edu-item .year{float:none;display:block;margin-top:0.25rem}}
+
+
